@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b8err3ubo1mld"]
+
+[ext_resource type="Texture2D" uid="uid://b7t8hsl7l480t" path="res://system/splash/godot.png" id="1_cfwoa"]
+[ext_resource type="Script" uid="uid://cbdhn6h42kkpe" path="res://system/splash/splash.gd" id="1_ll6vm"]
+
+[node name="splash" type="Control" unique_id=1368232061 node_paths=PackedStringArray("splash_rect")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ll6vm")
+splash_rect = NodePath("splash_rect")
+
+[node name="splash_rect" type="TextureRect" parent="." unique_id=235736363]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_cfwoa")
+stretch_mode = 5

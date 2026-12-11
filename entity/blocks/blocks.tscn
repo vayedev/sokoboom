@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c22iwbxuxe7j0"]
+
+[ext_resource type="Script" uid="uid://d3k5d7e4h63sn" path="res://scripts/moveables.gd" id="1_13qmb"]
+[ext_resource type="Texture2D" uid="uid://c8e1xotf2xb72" path="res://assets/sprite/blocks/blocks.png" id="2_0m16k"]
+
+[node name="Blocks" type="Node2D" unique_id=1424794003 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_13qmb")
+sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://d3k5d7e4h63sn"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1840370884]
+texture = ExtResource("2_0m16k")

@@ -1,0 +1,7 @@
+res://control_scheme.tscn
+res://default_bus_layout.tres
+res://system/mainGame/main_game.tscn
+res://entity/bomb/bombs.tscn
+res://scenes/default_bus_layout.tres
+res://system/splash/splash.tscn
+res://system/splash/splash.gd

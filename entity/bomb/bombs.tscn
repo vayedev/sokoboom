@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://g67rdcbikvhf"]
+
+[ext_resource type="Script" uid="uid://ddgb4hntrmr4r" path="res://entity/bomb/bombs.gd" id="1_des8i"]
+[ext_resource type="Texture2D" uid="uid://fn3pl01o1yex" path="res://assets/sprite/bomb/bomb.png" id="2_des8i"]
+[ext_resource type="AudioStream" uid="uid://chjrn55ff02gq" path="res://assets/sounds/bomb_sound.wav" id="3_qmirh"]
+
+[node name="Bombs" type="Node2D" unique_id=729022044 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_des8i")
+sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://d3k5d7e4h63sn"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=601137214]
+position = Vector2(0, -2)
+texture = ExtResource("2_des8i")
+
+[node name="explode_sfx" type="AudioStreamPlayer" parent="." unique_id=1574302387]
+stream = ExtResource("3_qmirh")
+volume_db = -20.0
+bus = &"SFX"

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://tf4rwdgbmgpy"]
+
+[ext_resource type="Script" uid="uid://del4lgask41c" path="res://UI/win_menu.gd" id="1_me3s3"]
+
+[node name="WinMenu" type="Control" unique_id=233568967]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_me3s3")
+
+[node name="Label" type="Label" parent="." unique_id=309625421]
+layout_mode = 0
+offset_left = -53.0
+offset_top = -12.0
+offset_right = 56.0
+offset_bottom = 11.0
+text = "YOU WIN YAY!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="confirmation" type="Label" parent="." unique_id=1354148185]
+layout_mode = 0
+offset_left = -92.0
+offset_top = 10.0
+offset_right = 93.0
+offset_bottom = 33.0
+text = "press space"
+horizontal_alignment = 1
+vertical_alignment = 1

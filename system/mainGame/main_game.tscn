@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://b1h3wvhoctjh1"]
+
+[ext_resource type="Script" uid="uid://p2pfb76fatmn" path="res://system/mainGame/main_game.gd" id="1_kgraj"]
+[ext_resource type="Script" uid="uid://bw3x65jcxq3et" path="res://system/systemManager/system_manager.gd" id="2_48iql"]
+[ext_resource type="PackedScene" uid="uid://tf4rwdgbmgpy" path="res://UI/win_menu.tscn" id="3_276ek"]
+[ext_resource type="PackedScene" uid="uid://cucw16onptf2m" path="res://scenes/control_scheme.tscn" id="3_fu1nd"]
+[ext_resource type="PackedScene" uid="uid://bh8jgxyyjhst6" path="res://system/mainGame/pause_root.tscn" id="3_mer46"]
+[ext_resource type="AudioStream" uid="uid://c4277xfsh5m04" path="res://assets/music/intro_main_song.wav" id="5_mer46"]
+
+[node name="mainGame" type="Node" unique_id=1207861881]
+process_mode = 3
+script = ExtResource("1_kgraj")
+
+[node name="systemManager" type="Node" parent="." unique_id=410091877]
+unique_name_in_owner = true
+process_mode = 3
+script = ExtResource("2_48iql")
+
+[node name="World" type="Node2D" parent="." unique_id=448981626]
+process_mode = 1
+
+[node name="LevelRoot" type="Node2D" parent="World" unique_id=1324913230]
+unique_name_in_owner = true
+
+[node name="EntityRoot" type="Node2D" parent="World" unique_id=932873299]
+unique_name_in_owner = true
+
+[node name="HUDLayer" type="CanvasLayer" parent="." unique_id=1879138722]
+layer = 30
+
+[node name="control_scheme" parent="HUDLayer" unique_id=2641697 instance=ExtResource("3_fu1nd")]
+unique_name_in_owner = true
+visible = false
+
+[node name="TransitionLayer" type="CanvasLayer" parent="." unique_id=772893709]
+process_mode = 3
+layer = 40
+
+[node name="TransitionRoot" type="Control" parent="TransitionLayer" unique_id=1331121774]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WinMenu" parent="TransitionLayer/TransitionRoot" unique_id=233568967 instance=ExtResource("3_276ek")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1394440577]
+process_mode = 2
+process_physics_priority = 878
+layer = 50
+
+[node name="PauseRoot" parent="PauseLayer" unique_id=898216298 instance=ExtResource("3_mer46")]
+unique_name_in_owner = true
+process_mode = 2
+visible = false
+
+[node name="AudioMaster" type="Node" parent="." unique_id=1347751918]
+
+[node name="MainMusic" type="AudioStreamPlayer" parent="AudioMaster" unique_id=1537190396]
+unique_name_in_owner = true
+stream = ExtResource("5_mer46")
+autoplay = true
+bus = &"Music"

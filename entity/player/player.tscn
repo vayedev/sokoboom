@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cl13fcer0suuv"]
+
+[ext_resource type="Script" uid="uid://d0hyw4rk6vpgj" path="res://entity/player/player.gd" id="1_nqnt1"]
+[ext_resource type="Texture2D" uid="uid://dj5ofrdhwf1vh" path="res://assets/sprite/player/player.png" id="2_e6ar1"]
+
+[node name="Player" type="Node2D" unique_id=1788421860 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_nqnt1")
+sprite = NodePath("sprite_player")
+
+[node name="sprite_player" type="Sprite2D" parent="." unique_id=1553856053]
+texture = ExtResource("2_e6ar1")

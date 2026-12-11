@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bh8jgxyyjhst6"]
+
+[ext_resource type="Script" uid="uid://bqp564w0i7dm" path="res://system/mainGame/pause_root.gd" id="1_la41h"]
+[ext_resource type="Texture2D" uid="uid://5qjnbr4xwpvt" path="res://assets/buttons/quitbutton.png" id="2_std07"]
+
+[node name="PauseRoot" type="Control" unique_id=898216298]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_la41h")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=489697955]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.13725491)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1930513514]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer" unique_id=526625767]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/MarginContainer" unique_id=1348816166]
+layout_mode = 2
+
+[node name="QuitButton" type="TextureButton" parent="CenterContainer/MarginContainer/VBoxContainer" unique_id=914937884]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("2_std07")
+
+[connection signal="pressed" from="CenterContainer/MarginContainer/VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

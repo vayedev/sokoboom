@@ -1,0 +1,14 @@
+AnimationPlayer
+AnimationTree
+TextureRect
+AnimatedSprite2D
+CenterContainer
+Label
+NinePatchRect
+CanvasLayer
+Sprite2D
+TextureButton
+MarginContainer
+VBoxContainer
+Button
+ColorRect

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://diyr2bl26c2n3"]
+
+[ext_resource type="Script" uid="uid://bjs88y8lbtlhr" path="res://scenes/story/orientation/story_orientation.gd" id="1_4yfus"]
+[ext_resource type="FontFile" uid="uid://dk60sp46akbuw" path="res://assets/fonts/BoldPixels.ttf" id="1_j2ldk"]
+
+[node name="story_orientation" type="Control" unique_id=631154859]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4yfus")
+
+[node name="HBoxContainer" type="CenterContainer" parent="." unique_id=1845774108]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="dialogue" type="Label" parent="HBoxContainer" unique_id=2108792771]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_j2ldk")
