@@ -10,11 +10,12 @@ const LEVEL_DEMO	: String = "placeholder"
 #OK beautify the pause menu
 #DONE add a control scheme to tell the players about controls
 #DONE add the ability to mute music
-#TODO add explosion effect for the bombs
+#TODO make the explosion effect good for the bomb
 #TODO add more levels, probably
-#TODO add story dialogues (orientation and ending)
+#DONE add story dialogue orientation
+#TODO add story dialogue ending
 #TODO add a boss fight, probably
-
+#TODO make the main music theme more groovy
 
 const mainMenuScene : String = "uid://dtrggko3s8tat"
 

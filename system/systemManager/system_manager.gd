@@ -6,7 +6,7 @@ class Move:
 	var direction: Vector2i
 	func undo() -> void:
 		if is_instance_valid(node):
-			node._slide(-direction) 
+			node._slide(-direction)
 			## the reverse function moves here so the actual undo function doesn't have to know 
 			## what kind of object is it
 			## be it bomb or block

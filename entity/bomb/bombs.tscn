@@ -2,16 +2,85 @@
 
 [ext_resource type="Script" uid="uid://ddgb4hntrmr4r" path="res://entity/bomb/bombs.gd" id="1_des8i"]
 [ext_resource type="Texture2D" uid="uid://fn3pl01o1yex" path="res://assets/sprite/bomb/bomb.png" id="2_des8i"]
+[ext_resource type="Texture2D" uid="uid://32a8wrt461c8" path="res://assets/sprite/boom-Sheet.png" id="3_4umik"]
 [ext_resource type="AudioStream" uid="uid://chjrn55ff02gq" path="res://assets/sounds/bomb_sound.wav" id="3_qmirh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vqq0m"]
+atlas = ExtResource("3_4umik")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acslr"]
+atlas = ExtResource("3_4umik")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5vcl"]
+atlas = ExtResource("3_4umik")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wiuf7"]
+atlas = ExtResource("3_4umik")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3m3la"]
+atlas = ExtResource("3_4umik")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2toq"]
+atlas = ExtResource("3_4umik")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v45gb"]
+atlas = ExtResource("3_4umik")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j0y7x"]
+atlas = ExtResource("3_4umik")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3oruj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_des8i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vqq0m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_acslr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5vcl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wiuf7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3m3la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l2toq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v45gb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0y7x")
+}],
+"loop": 0,
+"name": &"boom",
+"speed": 16.0
+}]
 
 [node name="Bombs" type="Node2D" unique_id=729022044 node_paths=PackedStringArray("sprite")]
 script = ExtResource("1_des8i")
-sprite = NodePath("Sprite2D")
+sprite = NodePath("bomb_sprite")
 metadata/_custom_type_script = "uid://d3k5d7e4h63sn"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=601137214]
+[node name="bomb_sprite" type="AnimatedSprite2D" parent="." unique_id=495977633]
 position = Vector2(0, -2)
-texture = ExtResource("2_des8i")
+sprite_frames = SubResource("SpriteFrames_3oruj")
+animation = &"boom"
 
 [node name="explode_sfx" type="AudioStreamPlayer" parent="." unique_id=1574302387]
 stream = ExtResource("3_qmirh")
