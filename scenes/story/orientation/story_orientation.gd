@@ -24,7 +24,7 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("next_level"):
 		print("monologue index: ", monologue_dialogue_index)
 		show_next_dialogue()
-		
+
 func show_dialogue() -> void:
 	dialogue.text = monologue_dialogue[monologue_dialogue_index]
 	
