@@ -1,9 +1,9 @@
+Label
 AnimatedSprite2D
 AnimationPlayer
 AnimationTree
 TextureRect
 CenterContainer
-Label
 NinePatchRect
 CanvasLayer
 Sprite2D

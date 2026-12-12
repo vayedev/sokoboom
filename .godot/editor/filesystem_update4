@@ -1,5 +1,3 @@
-res://system/mainGame/main_game.tscn
-res://entity/bomb/bombs.gd
-res://entity/bomb/bombs.tscn
-res://system/systemManager/system_manager.gd
-res://system/mainGame/main_game.gd
+res://scenes/story/orientation/story_orientation.tscn
+res://system/splash/splash.tscn
+res://scenes/story/orientation/story_orientation.gd

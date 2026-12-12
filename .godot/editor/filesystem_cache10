@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797045079
+::res://::1797073862
 export_presets.cfg::TextFile::-1::1796996308::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::7716976846109690630::1796534427::1796996054::1::::<><><>0<>0<>80bfaa88e157ac3c841a45876af14567<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1796992671
@@ -42,9 +42,9 @@ player.png::CompressedTexture2D::7853752841190683233::1796570970::1796571017::1:
 ::res://entity/::1796806339
 ::res://entity/blocks/::1796810323
 blocks.tscn::PackedScene::6724203457374220315::1796810323::0::1::::<><><>0<>0<><>::uid://d3k5d7e4h63sn::::res://scripts/moveables.gd<>uid://c8e1xotf2xb72::::res://assets/sprite/blocks/blocks.png
-::res://entity/bomb/::1796996162
-bombs.gd::GDScript::7382327742166158911::1796985094::0::1::::Bomb<>Moveables<><>0<>0<><>::
-bombs.tscn::PackedScene::487102235185160375::1796996162::0::1::::<><><>0<>0<><>::uid://ddgb4hntrmr4r::::res://entity/bomb/bombs.gd<>uid://fn3pl01o1yex::::res://assets/sprite/bomb/bomb.png<>uid://chjrn55ff02gq::::res://assets/sounds/bomb_sound.wav
+::res://entity/bomb/::1797047213
+bombs.gd::GDScript::7382327742166158911::1797046425::0::1::::Bomb<>Moveables<><>0<>0<><>::
+bombs.tscn::PackedScene::487102235185160375::1797047213::0::1::::<><><>0<>0<><>::uid://ddgb4hntrmr4r::::res://entity/bomb/bombs.gd<>uid://fn3pl01o1yex::::res://assets/sprite/bomb/bomb.png<>uid://32a8wrt461c8::::res://assets/sprite/boom-Sheet.png<>uid://chjrn55ff02gq::::res://assets/sounds/bomb_sound.wav
 ::res://entity/marker/::1796630974
 ::res://entity/marker/player_spawn/::1796783716
 player_spawn.gd::GDScript::3022330271445013907::1796571760::0::1::::SpawnPoint<>Marker2D<><>0<>0<><>::
@@ -86,9 +86,9 @@ base_level.gd::GDScript::2454074209846782839::1796878615::0::1::::BaseLevel<>Nod
 moveables.gd::GDScript::9147022005904171625::1796816007::0::1::::Moveables<>Node2D<><>0<>0<><>::
 ::res://system/::1796997454
 default_bus_layout.tres::AudioBusLayout::6582995771089116080::1796997082::0::1::::<><><>0<>0<><>::
-::res://system/mainGame/::1797000721
-main_game.gd::GDScript::1109490641163414817::1796990338::0::1::::mainGame<>Node<><>0<>0<><>::
-main_game.tscn::PackedScene::4227521740267240164::1797000721::0::1::::<><><>0<>0<><>::uid://p2pfb76fatmn::::res://system/mainGame/main_game.gd<>uid://bw3x65jcxq3et::::res://system/systemManager/system_manager.gd<>uid://tf4rwdgbmgpy::::res://UI/win_menu.tscn<>uid://cucw16onptf2m::::res://scenes/control_scheme.tscn<>uid://bh8jgxyyjhst6::::res://system/mainGame/pause_root.tscn<>uid://c4277xfsh5m04::::res://assets/music/intro_main_song.wav
+::res://system/mainGame/::1797046632
+main_game.gd::GDScript::1109490641163414817::1797046632::0::1::::mainGame<>Node<><>0<>0<><>::
+main_game.tscn::PackedScene::4227521740267240164::1797045191::0::1::::<><><>0<>0<><>::uid://p2pfb76fatmn::::res://system/mainGame/main_game.gd<>uid://bw3x65jcxq3et::::res://system/systemManager/system_manager.gd<>uid://tf4rwdgbmgpy::::res://UI/win_menu.tscn<>uid://cucw16onptf2m::::res://scenes/control_scheme.tscn<>uid://bh8jgxyyjhst6::::res://system/mainGame/pause_root.tscn<>uid://c4277xfsh5m04::::res://assets/music/intro_main_song.wav
 pause_root.gd::GDScript::104184890468154434::1796978101::0::1::::<>Control<><>0<>0<><>::
 pause_root.tscn::PackedScene::2946425468956761013::1796978101::0::1::::<><><>0<>0<><>::uid://bqp564w0i7dm::::res://system/mainGame/pause_root.gd<>uid://5qjnbr4xwpvt::::res://assets/buttons/quitbutton.png
 ::res://system/MainMenu/::1796981319
@@ -99,8 +99,8 @@ start_button.gd::GDScript::413544873397060964::1796907000::0::1::::<>Button<><>0
 godot.png::CompressedTexture2D::4673703982638863937::1796997330::1796997490::1::::<><><>0<>0<>86f220573c2a69548928afc20f23f819<>res://.godot/imported/godot.png-f9c59f4a195f7cdbb19a88c60ac684ed.ctex::
 splash.gd::GDScript::4849673218948141578::1796998711::0::1::::<>Control<><>0<>0<><>::
 splash.tscn::PackedScene::4711974083752894585::1796998776::0::1::::<><><>0<>0<><>::uid://b7t8hsl7l480t::::res://system/splash/godot.png<>uid://cbdhn6h42kkpe::::res://system/splash/splash.gd
-::res://system/systemManager/::1796908346
-system_manager.gd::GDScript::3989831261014179707::1796908346::0::1::::<>Node<><>0<>0<><>::
+::res://system/systemManager/::1797046525
+system_manager.gd::GDScript::3989831261014179707::1797046525::0::1::::<>Node<><>0<>0<><>::
 ::res://UI/::1796901192
 win_menu.gd::GDScript::219544303924168922::1796901192::0::1::::UI_WIN<>Control<><>0<>0<><>::
 win_menu.tscn::PackedScene::1345702229602069278::1796900973::0::1::::<><><>0<>0<><>::uid://del4lgask41c::::res://UI/win_menu.gd
