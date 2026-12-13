@@ -3,6 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://b5onxh4smbmr6" path="res://assets/menu/menu.png" id="1_jd7fg"]
 [ext_resource type="Script" uid="uid://cdn0o4c1jfexo" path="res://scenes/control_scheme.gd" id="1_o6mwn"]
 [ext_resource type="FontFile" uid="uid://dk60sp46akbuw" path="res://assets/fonts/BoldPixels.ttf" id="2_dpvwu"]
+[ext_resource type="VideoStream" uid="uid://cupmjd1p2ev8n" path="res://video/video_tuto_2.ogv" id="5_lyjnf"]
+
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_pl7sy"]
+file = "res://video/video_tuto_1.ogv"
 
 [node name="control_scheme" type="Control" unique_id=2641697]
 layout_mode = 3
@@ -56,13 +60,31 @@ vertical_alignment = 1
 
 [node name="TUTO_VIDEO_1" type="VideoStreamPlayer" parent="." unique_id=778627591]
 visible = false
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 84.0
+offset_top = 57.0
+offset_right = -98.0
+offset_bottom = -43.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = SubResource("VideoStreamTheora_pl7sy")
+volume_db = -80.0
+autoplay = true
+expand = true
 loop = true
 
 [node name="TUTO_VIDEO_2" type="VideoStreamPlayer" parent="." unique_id=236162524]
 visible = false
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 83.0
+offset_top = 57.0
+offset_right = 223.0
+offset_bottom = 134.0
+stream = ExtResource("5_lyjnf")
+volume_db = -80.0
+autoplay = true
+expand = true
+loop = true

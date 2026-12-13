@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://yu8u64e00s2j"]
+
+[ext_resource type="VideoStream" uid="uid://bm66snwsvj7d6" path="res://video/video_tuto_1.ogv" id="1_errlg"]
+
+[node name="Node2D" type="Node2D" unique_id=1675348630]
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1289361685]
+offset_left = -953.0
+offset_top = -435.0
+offset_right = 967.0
+offset_bottom = 645.0
+stream = ExtResource("1_errlg")

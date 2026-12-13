@@ -1,3 +1,4 @@
+res://video/
 res://scenes/
 res://assets/sprite/
 res://assets/sprite/bomb/
@@ -24,4 +25,3 @@ res://system/systemManager/
 res://entity/tiles/
 res://entity/marker/player_spawn/
 res://scenes/levels/level_0/
-res://scripts/

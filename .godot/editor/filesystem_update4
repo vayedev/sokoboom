@@ -8,3 +8,5 @@ res://scenes/levels/level_demo/level_demo.tscn
 res://scenes/levels/level_demo/level_demo.gd
 res://scenes/levels/level_0/level_0.tscn
 res://system/splash/splash.tscn
+res://scenes/test.tscn
+res://video/video_tuto_2.ogv
