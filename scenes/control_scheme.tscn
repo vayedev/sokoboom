@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cucw16onptf2m"]
 
 [ext_resource type="Texture2D" uid="uid://b5onxh4smbmr6" path="res://assets/menu/menu.png" id="1_jd7fg"]
+[ext_resource type="Script" uid="uid://cdn0o4c1jfexo" path="res://scenes/control_scheme.gd" id="1_o6mwn"]
 [ext_resource type="FontFile" uid="uid://dk60sp46akbuw" path="res://assets/fonts/BoldPixels.ttf" id="2_dpvwu"]
 
 [node name="control_scheme" type="Control" unique_id=2641697]
@@ -14,6 +15,7 @@ offset_right = 4.0
 offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_o6mwn")
 
 [node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1521060650]
 layout_mode = 0
@@ -29,30 +31,18 @@ patch_margin_right = 1
 patch_margin_bottom = 3
 axis_stretch_vertical = 1
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=49540279]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -4.0
-offset_top = 2.0
-offset_right = -4.0
-offset_bottom = 2.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Label" type="Label" parent="CenterContainer" unique_id=1988853048]
-layout_mode = 2
+[node name="content" type="Label" parent="." unique_id=1988853048]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 76.0
+offset_top = 34.0
+offset_right = 159.0
+offset_bottom = 48.0
 theme_override_fonts/font = ExtResource("2_dpvwu")
 theme_override_font_sizes/font_size = 16
-text = "WASD / Arrow to walk
-Z: Undo move
-E: Activate bombs
-R: Reset level
-M: Mute music
-Esc / P to pause"
+text = "test content"
 
-[node name="Label2" type="Label" parent="." unique_id=773819563]
+[node name="confirm" type="Label" parent="." unique_id=773819563]
 layout_mode = 0
 offset_left = 75.0
 offset_top = 148.0
@@ -63,3 +53,16 @@ theme_override_font_sizes/font_size = 12
 text = "press space to continue"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="TUTO_VIDEO_1" type="VideoStreamPlayer" parent="." unique_id=778627591]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+loop = true
+
+[node name="TUTO_VIDEO_2" type="VideoStreamPlayer" parent="." unique_id=236162524]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

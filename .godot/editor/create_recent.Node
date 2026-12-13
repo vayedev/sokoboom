@@ -1,4 +1,5 @@
 Label
+VideoStreamPlayer
 AnimatedSprite2D
 AnimationPlayer
 AnimationTree
@@ -11,4 +12,3 @@ TextureButton
 MarginContainer
 VBoxContainer
 Button
-ColorRect

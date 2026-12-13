@@ -1,3 +1,4 @@
+res://scenes/
 res://assets/sprite/
 res://assets/sprite/bomb/
 res://system/splash/
@@ -10,7 +11,6 @@ res://
 res://system/mainGame/
 res://system/
 res://scenes/story/orientation/
-res://scenes/
 res://assets/sounds/
 res://scenes/levels/level_boss1/
 res://entity/bomb/

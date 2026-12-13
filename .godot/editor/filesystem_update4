@@ -1,3 +1,10 @@
-res://scenes/story/orientation/story_orientation.tscn
+res://scenes/control_scheme.tscn
+res://system/mainGame/main_game.gd
+res://scenes/control_scheme.gd
+res://system/mainGame/main_game.tscn
+res://system/MainMenu/mainMenu.tscn
+res://scenes/tuto_video_1.tscn
+res://scenes/levels/level_demo/level_demo.tscn
+res://scenes/levels/level_demo/level_demo.gd
+res://scenes/levels/level_0/level_0.tscn
 res://system/splash/splash.tscn
-res://scenes/story/orientation/story_orientation.gd

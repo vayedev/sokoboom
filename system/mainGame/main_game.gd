@@ -1,7 +1,7 @@
 class_name mainGame
 extends Node
 
-const LEVEL_DEMO	: String = "placeholder"
+const LEVEL_DEMO	: String = "uid://v2mjn4qxkmm"
 
 #DONE add music theme
 #DONE add rudimentary dialogues (kinda wip i guess)
@@ -10,6 +10,7 @@ const LEVEL_DEMO	: String = "placeholder"
 #OK beautify the pause menu
 #DONE add a control scheme to tell the players about controls
 #DONE add the ability to mute music
+#TODO add some video tutorial
 #TODO make the explosion effect good for the bomb
 #TODO add more levels, probably
 #DONE add story dialogue orientation
@@ -23,7 +24,7 @@ const mainMenuScene : String = "uid://dtrggko3s8tat"
 #WorldRoot nodes
 @onready var level_root	: Node2D = %LevelRoot
 @onready var entity_root: Node2D = %EntityRoot
-const LEVEL_0		: String = "uid://v2mjn4qxkmm" # tutorial level
+const LEVEL_0		: String = "uid://11r46va44ykb" # tutorial level
 const LEVEL_1		: String = "uid://dyvfnibbus0kg"
 const LEVEL_2		: String = "uid://cgr01vo716145"
 const LEVEL_3		: String = "uid://c7cgryblqs0mw"
@@ -59,10 +60,6 @@ func _ready() -> void:
 	systemManager.level_won.connect(_on_level_won)
 	main_music.play()
 	control_scheme.visible = true
-
-func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"):
-		control_scheme.visible = false
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("pause"):
